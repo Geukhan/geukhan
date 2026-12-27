@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>극한 GEUKHAN: 무료 오픈 필드 3D 격투 게임 (맥, 윈도우)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="비가 그치지 않는 도시 무진에서 패를 모으고, 다섯 극한에 오른 자들과 싸우는 오픈 필드 3D 격투 액션. 혼자서도, 멀리 있는 친구와 둘이서도. 맥과 윈도우용 무료 다운로드.">
+<link rel="canonical" href="https://geukhan.github.io/geukhan/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="극한 GEUKHAN">
+<meta property="og:url" content="https://geukhan.github.io/geukhan/">
+<meta property="og:title" content="극한: 극한에 오른 자는 다섯뿐이다">
+<meta property="og:description" content="패를 모아 다섯 극한에 도전하는 무료 3D 격투 액션. 친구와 둘이서도 됩니다. 맥, 윈도우.">
+<meta property="og:image" content="https://geukhan.github.io/geukhan/img/card.jpg?v=1.1.1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="등이 늘어선 거리 위에 검은 해가 떠 있고, 극한이라고 크게 쓰여 있다">
+<meta property="og:video" content="https://geukhan.github.io/geukhan/img/film.mp4?v=1.1.1">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.1.1","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<meta name="theme-color" content="#1a0710">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--night:#1a0710;--wine:#2b0c17;--red:#c9281c;--lamp:#ffd9a8;--ink:#fbf1e8;--dim:#d3b9b1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+b,h3,dt,.num{font-weight:500}
+h2{font-weight:400}
+h2{font-size:clamp(28px,3.9vw,44px);line-height:1.25;letter-spacing:-.02em;margin:0 0 .5em;text-wrap:balance}
+h3{font-size:21px;margin:0 0 .3em}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding-block:clamp(44px,7vw,92px);padding-inline:max(5vw,18px)}
+.in{max-width:1180px;margin-inline:auto}
+
+.hero{position:relative;min-height:min(100svh,860px);display:grid;grid-template-rows:auto 1fr;isolation:isolate;padding-inline:max(5vw,18px)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 30%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 22%,rgba(26,7,16,.1) 45%,rgba(26,7,16,.86) 82%,var(--night) 100%)}
+nav{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;padding-block:14px;width:100%;max-width:1180px;margin-inline:auto}
+nav a{text-decoration:none;padding:10px 0;min-height:44px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav b{margin-inline-end:auto;font-size:17px}
+.lead{align-self:end;width:100%;max-width:1180px;margin-inline:auto;padding-block:22vh clamp(24px,4vw,48px);text-shadow:0 1px 14px rgba(26,7,16,.8)}
+h1{position:relative;width:1.194em;height:.74em;font-size:clamp(150px,min(29vw,41svh),360px);margin:0 0 .15em -.03em}
+.hero h1 img{position:absolute;inset:auto;height:auto;max-width:none;object-fit:fill;filter:drop-shadow(0 1px 7px rgba(26,7,16,.8))}
+.hero h1 .ti{left:.0078em;top:.1971em;width:1.19em}
+.hero h1 .han{font-size:.72em;left:.9953em;top:-.0102em;width:2.014em}
+.lead p{font-size:clamp(17px,1.9vw,21px);max-width:34em;margin-bottom:1.3em}
+.get{display:flex;flex-wrap:wrap;gap:12px;text-shadow:none}
+.btn{display:grid;gap:1px;padding:13px 26px 14px;min-width:232px;text-decoration:none;background:var(--ink);color:#2a0b14;border:0;border-radius:4px;font:inherit;text-align:start;cursor:pointer}
+.btn b{font-size:19px;line-height:1.45}
+.btn span{font-size:14px;line-height:1.4}
+.btn:hover{background:#fff}
+.btn.main{background:var(--red);color:#fff}
+.btn.main:hover{background:#dc3324}
+.note{font-size:14.5px;color:var(--dim);margin:14px 0 0}
+#phone{display:none;margin:0 0 14px;font-size:16px}
+.share{font-family:inherit;font-weight:500;font-size:16px;line-height:1.4;color:var(--ink);background:none;border:2px solid currentColor;border-radius:4px;padding:10px 20px;min-height:48px;cursor:pointer}
+.share:hover{background:var(--ink);color:#2a0b14}
+.paper .share{color:#2a0b14}.paper .share:hover{background:#2a0b14;color:#f3e6d8}
+
+.film{background:#0b0307}.film video{display:block;width:min(100%,calc(86svh*16/9));height:auto;aspect-ratio:16/9;margin-inline:auto}
+
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:28px}
+.five figure{margin:0;position:relative;background:var(--wine);border-bottom:5px solid var(--c)}
+.five img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.five figcaption{padding:14px 14px 18px}
+.five .num{font-size:30px;line-height:1.2;color:var(--c);display:block;margin-bottom:6px}
+.five b{display:block}
+.five small{font-size:14px;color:var(--dim);display:block;line-height:1.5}
+
+.scenes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:28px}
+.scenes figure{margin:0;grid-column:span 2}
+.scenes figure:nth-child(-n+2){grid-column:span 3}
+.scenes img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.scenes figcaption{padding:9px 0 12px;font-size:15px;color:var(--dim)}
+
+.red{background:var(--red);color:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+ol{margin:0;padding:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;display:grid;grid-template-columns:34px 1fr;padding-block:11px;border-top:1px solid rgba(255,255,255,.34)}
+ol li::before{content:counter(n);font-weight:500;font-size:17px}
+.req{font-size:15px;margin-bottom:1.2em}
+
+.paper{background:#f3e6d8;color:#2a0b14}
+.paper ol li{border-color:rgba(42,11,20,.28)}
+.paper .btn{background:#2a0b14;color:#fff}
+dl{margin:0}
+dt{padding-top:13px;border-top:1px solid rgba(42,11,20,.28)}
+dd{margin:2px 0 13px;max-width:62ch}
+
+.end .get{margin-block:6px 14px}
+details{margin-top:18px;color:var(--dim)}
+summary{cursor:pointer;padding-block:10px;min-height:44px}
+code{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+footer{padding:22px max(5vw,18px) 40px;font-size:14px;color:var(--dim)}
+footer p{margin:0 auto;max-width:1180px}
+
+@media(max-width:900px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(n+4){grid-column:span 3}.five figure:nth-child(n+4) img{aspect-ratio:4/3;object-position:50% 12%}}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.scenes figure,.scenes figure:nth-child(-n+2){grid-column:span 6}.btn{flex:1 1 100%}.lead{padding-top:38vh}}
+@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}.five figure,.five figure:nth-child(n+4){grid-column:auto;display:grid;grid-template-columns:38% 1fr;border-bottom:0;border-left:5px solid var(--c)}.five figure:nth-child(n) img{aspect-ratio:1;object-position:50% 12%}nav b{flex-basis:100%}.hero h1 .han{left:1.0553em;top:.0198em;font-size:.62em}.hero::after{background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 20%,rgba(26,7,16,.12) 36%,rgba(26,7,16,.74) 52%,rgba(26,7,16,.88) 82%,var(--night) 100%)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<img src="img/hero.jpg" alt="붉은 등이 늘어선 섬의 거리. 길 끝의 성 위에 검은 해가 떠 있다" fetchpriority="high">
+<nav><b>극한 GEUKHAN</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a></nav>
+<div class="lead">
+<h1><img class="han" src="img/hanja.webp" width="1289" height="582" alt=""><img class="ti" src="img/title.webp" width="1071" height="572" alt="극한"></h1>
+<p>비가 그치지 않는 도시 무진에서 패를 모으고, 다섯 극한에 오른 자들과 싸우는 오픈 필드 3D 격투 액션.</p>
+<p id="phone">컴퓨터에서 하는 게임입니다. 이 주소를 컴퓨터로 보내 받으세요.</p>
+<div class="get" id="get">
+<a class="btn main" id="mac" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>865MB, M1 이후의 맥</span></a>
+<a class="btn main" id="win" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>723MB, 윈도우 10과 11</span></a>
+</div>
+<p class="note">무료이고 가입도 필요 없습니다. 판 1.1.1, 2026년 12월 27일.</p>
+</div>
+</header>
+
+<main>
+<section class="film" aria-label="플레이 영상"><video id="film" src="img/film.mp4" poster="img/film.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video></section>
+<section class="band" id="game"><div class="in">
+<h2>극한에 오른 자는 다섯뿐이다</h2>
+<p>싸우는 방식에 따라 다섯 숙련이 쌓이고, 시련을 넘을 때마다 한 디딤씩 오릅니다. 극한은 그 극한에 오른 자를 꺾고 마지막 시련까지 넘어야 열립니다. 하나에 오르면 다음은 두 배로 어려워집니다.</p>
+<div class="five">
+<figure style="--c:#ff6a3d"><img src="img/power.jpg" alt="힘의 극한에 오른 자" loading="lazy"><figcaption><span class="num">힘</span><b>붕괴</b><small>막을 수 없는 일격과 충격파</small></figcaption></figure>
+<figure style="--c:#5cd6ff"><img src="img/speed.jpg" alt="속도의 극한에 오른 자" loading="lazy"><figcaption><span class="num">속도</span><b>초월보</b><small>세상이 느려진다</small></figcaption></figure>
+<figure style="--c:#b595ff"><img src="img/space.jpg" alt="공간의 극한에 오른 자" loading="lazy"><figcaption><span class="num">공간</span><b>절대간격</b><small>간격 안의 공격이 닿지 않는다</small></figcaption></figure>
+<figure style="--c:#ffcc5c"><img src="img/mind.jpg" alt="정신의 극한에 오른 자" loading="lazy"><figcaption><span class="num">정신</span><b>부동심</b><small>쓰러지지 않고, 약한 적은 얼어붙는다</small></figcaption></figure>
+<figure style="--c:#5cffa3"><img src="img/tech.jpg" alt="기술의 극한에 오른 자" loading="lazy"><figcaption><span class="num">기술</span><b>만류</b><small>모든 공격을 흘려 되돌린다</small></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--wine)"><div class="in">
+<h2>혼자서 시작해 패를 이룬다</h2>
+<p>쓰러뜨린 상대를 끌어들여 주먹패에서 크루, 써클, 연합으로 키웁니다. 이름과 로고도 직접 만듭니다. 이야기는 무진의 다섯 세력에서 시작해 바다 건너 해가 뜨지 않는 섬으로 이어집니다.</p>
+<div class="scenes">
+<figure><img src="img/s1.jpg" alt="비 내리는 항구에서 세 패가 뒤엉켜 싸운다" loading="lazy"><figcaption>세 패가 한꺼번에 맞붙는 항구</figcaption></figure>
+<figure><img src="img/s2.jpg" alt="화면의 색이 사라지고 흰 눈이 비친다" loading="lazy"><figcaption>공백. 생각이 사라지고 몸이 스스로 싸운다</figcaption></figure>
+<figure><img src="img/s3.jpg" alt="등을 켠 배 위의 싸움" loading="lazy"><figcaption>불 끈 배로 건너가는 밤바다</figcaption></figure>
+<figure><img src="img/s4.jpg" alt="두 사람이 함께 우두머리와 싸운다" loading="lazy"><figcaption>친구와 둘이서 치르는 우두머리전</figcaption></figure>
+<figure><img src="img/s5.jpg" alt="어두운 물 위의 결투" loading="lazy"><figcaption>물결이 진짜를 알려 주는 뜰</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band red" id="install"><div class="in">
+<h2>설치</h2>
+<div class="two">
+<div><h3>맥</h3><p class="req">M1 이후의 맥, macOS 11 이상, 빈 공간 2GB</p>
+<ol>
+<li>받은 GEUKHAN-Mac.dmg를 열고 "극한"을 "응용 프로그램"으로 끌어다 놓습니다.</li>
+<li>응용 프로그램에서 "극한"을 엽니다. 처음에는 맥이 확인할 수 없는 앱이라며 막습니다. 유료 개발자 등록을 하지 않은 앱이라서 그렇습니다.</li>
+<li>시스템 설정의 "개인정보 보호 및 보안" 아래쪽에서 "그래도 열기"를 누릅니다. 한 번만 하면 됩니다.</li>
+</ol></div>
+<div><h3>윈도우</h3><p class="req">64비트 윈도우 10이나 11, 별도 그래픽 카드 권장, 빈 공간 2GB</p>
+<ol>
+<li>받은 GEUKHAN-Windows.zip의 압축을 모두 풉니다. 압축 파일 안에서 바로 열면 켜지지 않습니다.</li>
+<li>GEUKHAN 폴더의 GEUKHAN.exe를 엽니다. 파일을 따로 옮기지 마세요.</li>
+<li>모르는 앱이라는 알림이 나오면 "추가 정보"를 누른 뒤 실행합니다. 이것도 유료 등록을 하지 않아서 나옵니다.</li>
+</ol></div>
+</div>
+<p style="margin:26px 0 0">경고를 넘기는 것은 이 페이지에서 직접 받은 파일일 때만 하세요. 다른 곳에서 받은 파일이면 지우는 편이 안전합니다.</p>
+</div></section>
+
+<section class="band paper" id="coop"><div class="in two">
+<div><h2>친구와 함께 하기</h2>
+<p>멀리 있는 친구 한 명과 이어집니다. 맥과 윈도우도 서로 이어집니다. 두 사람의 판 번호가 같아야 합니다.</p>
+<ol>
+<li>첫 화면에서 "함께 하기"를 누르고, 방장이 "방 만들기"로 나온 방 코드를 친구에게 보냅니다.</li>
+<li>친구는 "받은 방 코드 붙여넣기"를 누르고, 나온 답장 코드를 방장에게 돌려보냅니다.</li>
+<li>방장이 "답장 코드 붙여넣기"를 누르면 이어집니다.</li>
+</ol>
+<p style="margin-top:18px">코드에는 두 컴퓨터의 인터넷 주소가 들어 있습니다. 아는 친구에게만 보내세요.</p>
+<button type="button" class="share">친구에게 이 페이지 보내기</button></div>
+<div id="help"><h2>안 될 때</h2>
+<dl>
+<dt>친구와 이어지지 않는다</dt><dd>첫 화면 오른쪽 아래의 판 번호를 서로 맞춰 봅니다. 방을 닫고 새 코드로 다시 하거나, 방장을 바꿔 봅니다. 방화벽이 물으면 허용합니다.</dd>
+<dt>휴대폰 테더링이나 회사, 학교 인터넷을 쓴다</dt><dd>막혀 있을 수 있습니다. 집 인터넷이 가장 잘 됩니다.</dd>
+<dt>게임이 느리다</dt><dd>설정에서 화질을 낮춥니다. F11로 전체 화면을 켜고 끕니다.</dd>
+<dt>새 판이 나왔다</dt><dd>이 페이지에서 다시 받아 덮어씁니다. 저장은 따로 남아 있어 그대로 이어집니다.</dd>
+</dl></div>
+</div></section>
+
+<section class="band end"><div class="in">
+<h2>극한 1.1.1</h2>
+<p>3부 3장 "안개 저택"이 들어갔습니다. 안개 낀 본가에서 세 사람과 겨룹니다. 1부 우두머리의 체력 막대가 보이지 않던 것을 고쳤습니다.</p>
+<div class="get">
+<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>865MB, M1 이후의 맥</span></a>
+<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>723MB, 윈도우 10과 11</span></a>
+</div>
+<button type="button" class="share">친구에게 이 페이지 보내기</button>
+<details><summary>받은 파일이 온전한지 확인하기 (SHA-256)</summary>
+<p><code>GEUKHAN-Mac.dmg<br>66944a314a66077b243aca851d504c96772d3bbb85c2b5a44838e1fd3c8cc5ed</code></p><p><code>GEUKHAN-Windows.zip<br>5e6ece555ae5ce235df42589c074f1e37920e972511a95eb998dc9741f5db428</code></p></details>
+</div></section>
+</main>
+<footer><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
+<script>
+{
+const ua=navigator.userAgent, touch=/iPhone|iPad|Android/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+const film=document.getElementById('film');   // 보일 때만 소리 없이 틀고, 화면 밖으로 나가면 멈춘다
+let mine=true; film.addEventListener('pointerdown',()=>mine=false);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!navigator.connection?.saveData) new IntersectionObserver(([e])=>{ if(!mine)return; e.isIntersecting?film.play().catch(()=>{}):film.pause() },{threshold:.5}).observe(film);
+const page=document.querySelector('link[rel=canonical]').href;
+const send=async el=>{ const was=el.dataset.was??=el.textContent;
+  if(touch&&navigator.share){ try{ await navigator.share({title:'극한 GEUKHAN',text:'극한에 오른 자는 다섯뿐이다. 무료 3D 격투 게임',url:page}); return }catch(e){ if(e.name==='AbortError')return } }
+  try{ await navigator.clipboard.writeText(page); el.textContent='주소를 복사했습니다' }catch(e){ el.textContent=page; return }
+  setTimeout(()=>{el.textContent=was},2500) };
+document.querySelectorAll('.share').forEach(b=>b.onclick=()=>send(b));
+const get=document.getElementById('get'), mac=document.getElementById('mac'), win=document.getElementById('win');
+if(touch){
+  document.getElementById('phone').style.display='block';
+  mac.classList.remove('main'); win.classList.remove('main');
+  const b=document.createElement('button'); b.type='button'; b.className='btn main'; b.innerHTML='<b>컴퓨터로 주소 보내기</b><span>메신저나 메일로 보내 컴퓨터에서 엽니다</span>';
+  b.onclick=()=>send(b.firstChild);
+  get.prepend(b);
+}else{
+  const w=/Windows/i.test(ua), first=w?win:mac, second=w?mac:win;
+  if(w||/Macintosh/.test(ua)){ first.querySelector('b').textContent='다운로드하기'; first.querySelector('span').textContent=(w?'윈도우용, ':'맥용, ')+first.querySelector('span').textContent; second.classList.remove('main'); get.prepend(first) }
+}
+}
+</script>
+</body>
+</html>
