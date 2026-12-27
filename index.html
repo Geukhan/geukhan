@@ -8,20 +8,21 @@
 <link rel="canonical" href="https://geukhan.github.io/geukhan/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="극한 GEUKHAN">
+<meta property="og:site_name" content="무진 게임즈">
+<meta name="author" content="무진 게임즈">
 <meta property="og:url" content="https://geukhan.github.io/geukhan/">
 <meta property="og:title" content="극한: 극한에 오른 자는 다섯뿐이다">
 <meta property="og:description" content="패를 모아 다섯 극한에 도전하는 무료 3D 격투 액션. 친구와 둘이서도 됩니다. 맥, 윈도우.">
-<meta property="og:image" content="https://geukhan.github.io/geukhan/img/card.jpg?v=1.1.1">
+<meta property="og:image" content="https://geukhan.github.io/geukhan/img/card.jpg?v=1.1.2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="등이 늘어선 거리 위에 검은 해가 떠 있고, 극한이라고 크게 쓰여 있다">
-<meta property="og:video" content="https://geukhan.github.io/geukhan/img/film.mp4?v=1.1.1">
+<meta property="og:video" content="https://geukhan.github.io/geukhan/img/film.mp4?v=1.1.2">
 <meta property="og:video:type" content="video/mp4">
 <meta property="og:video:width" content="1280">
 <meta property="og:video:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.1.1","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","author":{"@type":"Organization","name":"무진 게임즈","alternateName":["武陣","Mujin Games"]},"genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.1.2","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
 <meta name="theme-color" content="#1a0710">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,6 +105,8 @@ summary{cursor:pointer;padding-block:10px;min-height:44px}
 code{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 footer{padding:22px max(5vw,18px) 40px;font-size:14px;color:var(--dim)}
 footer p{margin:0 auto;max-width:1180px}
+.mj{display:flex;align-items:center;gap:10px}.mj img{height:36px;width:auto}
+footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-height:1.35}.big img{height:76px}.big small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim)}
 
 @media(max-width:900px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(n+4){grid-column:span 3}.five figure:nth-child(n+4) img{aspect-ratio:4/3;object-position:50% 12%}}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.scenes figure,.scenes figure:nth-child(-n+2){grid-column:span 6}.btn{flex:1 1 100%}.lead{padding-top:38vh}}
@@ -114,16 +117,16 @@ footer p{margin:0 auto;max-width:1180px}
 <body>
 <header class="hero">
 <img src="img/hero.jpg" alt="붉은 등이 늘어선 섬의 거리. 길 끝의 성 위에 검은 해가 떠 있다" fetchpriority="high">
-<nav><b>극한 GEUKHAN</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a></nav>
+<nav><b class="mj"><img src="img/seal.webp" width="264" height="500" alt="武陣">무진 게임즈</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a></nav>
 <div class="lead">
 <h1><img class="han" src="img/hanja.webp" width="1289" height="582" alt=""><img class="ti" src="img/title.webp" width="1071" height="572" alt="극한"></h1>
 <p>비가 그치지 않는 도시 무진에서 패를 모으고, 다섯 극한에 오른 자들과 싸우는 오픈 필드 3D 격투 액션.</p>
 <p id="phone">컴퓨터에서 하는 게임입니다. 이 주소를 컴퓨터로 보내 받으세요.</p>
 <div class="get" id="get">
-<a class="btn main" id="mac" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>865MB, M1 이후의 맥</span></a>
-<a class="btn main" id="win" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>723MB, 윈도우 10과 11</span></a>
+<a class="btn main" id="mac" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.2/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>866MB, M1 이후의 맥</span></a>
+<a class="btn main" id="win" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.2/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>724MB, 윈도우 10과 11</span></a>
 </div>
-<p class="note">무료이고 가입도 필요 없습니다. 판 1.1.1, 2026년 12월 27일.</p>
+<p class="note">무료이고 가입도 필요 없습니다. 판 1.1.2, 2026년 12월 27일.</p>
 </div>
 </header>
 
@@ -192,18 +195,18 @@ footer p{margin:0 auto;max-width:1180px}
 </div></section>
 
 <section class="band end"><div class="in">
-<h2>극한 1.1.1</h2>
-<p>3부 3장 "안개 저택"이 들어갔습니다. 안개 낀 본가에서 세 사람과 겨룹니다. 1부 우두머리의 체력 막대가 보이지 않던 것을 고쳤습니다.</p>
+<h2>극한 1.1.2</h2>
+<p>게임을 켜면 붓으로 그은 武陣이 검광에 갈라지는 무진 게임즈의 로고 장면이 나옵니다. 이야기는 3부 3장 "안개 저택"까지 들어 있습니다.</p>
 <div class="get">
-<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>865MB, M1 이후의 맥</span></a>
-<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.1/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>723MB, 윈도우 10과 11</span></a>
+<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.2/GEUKHAN-Mac.dmg"><b>맥용 다운로드하기</b><span>866MB, M1 이후의 맥</span></a>
+<a class="btn main" href="https://github.com/Geukhan/geukhan/releases/download/v1.1.2/GEUKHAN-Windows.zip"><b>윈도우용 다운로드하기</b><span>724MB, 윈도우 10과 11</span></a>
 </div>
 <button type="button" class="share">친구에게 이 페이지 보내기</button>
 <details><summary>받은 파일이 온전한지 확인하기 (SHA-256)</summary>
-<p><code>GEUKHAN-Mac.dmg<br>66944a314a66077b243aca851d504c96772d3bbb85c2b5a44838e1fd3c8cc5ed</code></p><p><code>GEUKHAN-Windows.zip<br>5e6ece555ae5ce235df42589c074f1e37920e972511a95eb998dc9741f5db428</code></p></details>
+<p><code>GEUKHAN-Mac.dmg<br>8eb7b89259196b33a60fa2ba0b4db44e336d22eeb3f0debfc155627b2d530a64</code></p><p><code>GEUKHAN-Windows.zip<br>558307dac245e32a1c703eaef27e1652fdd974df9194f6a834fc23aa2fb34b30</code></p></details>
 </div></section>
 </main>
-<footer><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
+<footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
 <script>
 {
 const ua=navigator.userAgent, touch=/iPhone|iPad|Android/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
