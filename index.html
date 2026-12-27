@@ -99,6 +99,10 @@ dl{margin:0}
 dt{padding-top:13px;border-top:1px solid rgba(42,11,20,.28)}
 dd{margin:2px 0 13px;max-width:62ch}
 
+.rules{column-gap:clamp(28px,5vw,72px);row-gap:0;margin-top:26px}
+.rules li{padding-block:18px 8px;align-content:start}.rules li::before{font-size:21px}
+.rules ul{margin:0 0 1em;padding-inline-start:1.15em;list-style:disc}.rules li li{display:list-item;counter-increment:none;padding:3px 0;border:0}.rules li li::before{content:none}
+
 .end .get{margin-block:6px 14px}
 details{margin-top:18px;color:var(--dim)}
 summary{cursor:pointer;padding-block:10px;min-height:44px}
@@ -110,14 +114,14 @@ footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-hei
 
 @media(max-width:900px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(n+4){grid-column:span 3}.five figure:nth-child(n+4) img{aspect-ratio:4/3;object-position:50% 12%}}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.scenes figure,.scenes figure:nth-child(-n+2){grid-column:span 6}.btn{flex:1 1 100%}.lead{padding-top:38vh}}
-@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}.five figure,.five figure:nth-child(n+4){grid-column:auto;display:grid;grid-template-columns:38% 1fr;border-bottom:0;border-left:5px solid var(--c)}.five figure:nth-child(n) img{aspect-ratio:1;object-position:50% 12%}nav b{flex-basis:100%}.hero h1 .han{left:1.0553em;top:.0198em;font-size:.62em}.hero::after{background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 20%,rgba(26,7,16,.12) 36%,rgba(26,7,16,.74) 52%,rgba(26,7,16,.88) 82%,var(--night) 100%)}}
+@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}.five figure,.five figure:nth-child(n+4){grid-column:auto;display:grid;grid-template-columns:38% 1fr;border-bottom:0;border-left:5px solid var(--c)}.five figure:nth-child(n) img{aspect-ratio:1;object-position:50% 12%}nav b{flex-basis:100%}nav{column-gap:15px}.hero h1 .han{left:1.0553em;top:.0198em;font-size:.62em}.hero::after{background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 20%,rgba(26,7,16,.12) 36%,rgba(26,7,16,.74) 52%,rgba(26,7,16,.88) 82%,var(--night) 100%)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero">
 <img src="img/hero.jpg" alt="붉은 등이 늘어선 섬의 거리. 길 끝의 성 위에 검은 해가 떠 있다" fetchpriority="high">
-<nav><b class="mj"><img src="img/seal.webp" width="264" height="500" alt="武陣">무진 게임즈</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a></nav>
+<nav><b class="mj"><img src="img/seal.webp" width="264" height="500" alt="武陣">무진 게임즈</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a><a href="#stream">방송</a></nav>
 <div class="lead">
 <h1><img class="han" src="img/hanja.webp" width="1289" height="582" alt=""><img class="ti" src="img/title.webp" width="1071" height="572" alt="극한"></h1>
 <p>비가 그치지 않는 도시 무진에서 패를 모으고, 다섯 극한에 오른 자들과 싸우는 오픈 필드 3D 격투 액션.</p>
@@ -204,6 +208,18 @@ footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-hei
 <button type="button" class="share">친구에게 이 페이지 보내기</button>
 <details><summary>받은 파일이 온전한지 확인하기 (SHA-256)</summary>
 <p><code>GEUKHAN-Mac.dmg<br>8eb7b89259196b33a60fa2ba0b4db44e336d22eeb3f0debfc155627b2d530a64</code></p><p><code>GEUKHAN-Windows.zip<br>558307dac245e32a1c703eaef27e1652fdd974df9194f6a834fc23aa2fb34b30</code></p></details>
+</div></section>
+
+<section class="band" id="stream" style="background:var(--wine)"><div class="in">
+<h2>방송 및 저작권 안내</h2>
+<p>본 게임 &lt;극한&gt;은 개인 및 기업 소속 스트리머, 크리에이터의 실시간 방송 송출과 편집 영상(유튜브, 치지직, SOOP 등) 업로드를 전면 허용합니다.</p>
+<ol class="two rules">
+<li><div><h3>수익 창출 허용</h3><p>방송 및 플레이 영상을 통한 후원, 조회수 광고 수익 등 모든 형태의 영상 수익 창출이 자유롭게 가능합니다. 별도의 사전 허락을 구하지 않으셔도 됩니다.</p></div></li>
+<li><div><h3>음원(BGM) 저작권 안내</h3><p>게임에 수록된 모든 배경음악(BGM)은 '무진 게임즈(MUJIN GAMES)'에서 자체 제작한 오리지널 음원입니다. 방송 송출 및 유튜브 업로드 시 저작권 경고나 수익 제한 문제가 발생하지 않으니 안심하고 플레이해 주세요.</p></div></li>
+<li><div><h3>금지 사항</h3><ul><li>게임 설치 파일의 무단 수정 및 재배포</li><li>본 게임을 활용한 상업적 유료 판매 행위</li><li>게임의 본래 의도를 훼손하는 악의적·불법적 콘텐츠 제작</li></ul></div></li>
+<li><div><h3>권장 사항 (선택)</h3><p>방송 제목이나 영상 설명란에 게임 <span style="white-space:nowrap">제목(&lt;극한&gt;)과</span> 다운로드 페이지 링크를 함께 기재해 주시면 개발자에게 큰 힘이 됩니다.</p></div></li>
+</ol>
+<p class="note">Developed by MUJIN GAMES (무진 게임즈)</p>
 </div></section>
 </main>
 <footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
