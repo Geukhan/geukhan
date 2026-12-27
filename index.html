@@ -22,7 +22,7 @@
 <meta property="og:video:width" content="1280">
 <meta property="og:video:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","author":{"@type":"Organization","name":"무진 게임즈","alternateName":["武陣","Mujin Games"]},"genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.1.2","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","author":{"@type":"Organization","name":"무진 게임즈","alternateName":["武陣","Mujin Games"],"sameAs":["https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA"]},"genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.1.2","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
 <meta name="theme-color" content="#1a0710">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,6 +70,7 @@ h1{position:relative;width:1.194em;height:.74em;font-size:clamp(150px,min(29vw,4
 .paper .share{color:#2a0b14}.paper .share:hover{background:#2a0b14;color:#f3e6d8}
 
 .film{background:#0b0307}.film video{display:block;width:min(100%,calc(86svh*16/9));height:auto;aspect-ratio:16/9;margin-inline:auto}
+.yt{margin:0;max-width:none;text-align:center;padding:6px 18px 10px}.yt a{display:inline-block;padding:10px 6px;min-height:44px;text-underline-offset:5px}.yt a:hover{color:var(--lamp)}
 
 .five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:28px}
 .five figure{margin:0;position:relative;background:var(--wine);border-bottom:5px solid var(--c)}
@@ -110,7 +111,7 @@ code{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 footer{padding:22px max(5vw,18px) 40px;font-size:14px;color:var(--dim)}
 footer p{margin:0 auto;max-width:1180px}
 .mj{display:flex;align-items:center;gap:10px}.mj img{height:36px;width:auto}
-footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-height:1.35}.big img{height:76px}.big small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim)}
+footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-height:1.35}.big img{height:76px}.big .ch{margin-inline-start:auto;font-size:16px;padding:10px 0;min-height:44px;text-underline-offset:5px}.big .ch:hover{color:var(--lamp)}.big small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim)}
 
 @media(max-width:900px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(n+4){grid-column:span 3}.five figure:nth-child(n+4) img{aspect-ratio:4/3;object-position:50% 12%}}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.scenes figure,.scenes figure:nth-child(-n+2){grid-column:span 6}.btn{flex:1 1 100%}.lead{padding-top:38vh}}
@@ -135,7 +136,7 @@ footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-hei
 </header>
 
 <main>
-<section class="film" aria-label="플레이 영상"><video id="film" src="img/film.mp4" poster="img/film.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video></section>
+<section class="film" aria-label="플레이 영상"><video id="film" src="img/film.mp4" poster="img/film.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video><p class="yt"><a href="https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA" target="_blank" rel="noopener">새 영상과 소식은 유튜브 채널에서</a></p></section>
 <section class="band" id="game"><div class="in">
 <h2>극한에 오른 자는 다섯뿐이다</h2>
 <p>싸우는 방식에 따라 다섯 숙련이 쌓이고, 시련을 넘을 때마다 한 디딤씩 오릅니다. 극한은 그 극한에 오른 자를 꺾고 마지막 시련까지 넘어야 열립니다. 하나에 오르면 다음은 두 배로 어려워집니다.</p>
@@ -222,7 +223,7 @@ footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-hei
 <p class="note">Developed by MUJIN GAMES (무진 게임즈)</p>
 </div></section>
 </main>
-<footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
+<footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span><a class="ch" href="https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA" target="_blank" rel="noopener">유튜브 채널</a></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
 <script>
 {
 const ua=navigator.userAgent, touch=/iPhone|iPad|Android/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
