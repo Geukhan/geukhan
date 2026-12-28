@@ -22,7 +22,7 @@
 <meta property="og:video:width" content="1280">
 <meta property="og:video:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","author":{"@type":"Organization","name":"무진 게임즈","alternateName":["武陣","Mujin Games"],"sameAs":["https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA"]},"genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.4.0","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"극한 GEUKHAN","url":"https://geukhan.github.io/geukhan/","image":"https://geukhan.github.io/geukhan/img/card.jpg","inLanguage":"ko","author":{"@type":"Organization","name":"무진 게임즈","url":"https://geukhan.github.io/","alternateName":["武陣","Mujin Games"],"sameAs":["https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA"]},"genre":["액션","격투","오픈 월드"],"gamePlatform":["macOS","Windows"],"operatingSystem":"macOS 11 이상, Windows 10 이상","applicationCategory":"GameApplication","softwareVersion":"1.4.0","playMode":["SinglePlayer","CoOp"],"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
 <meta name="theme-color" content="#1a0710">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +48,7 @@ p{margin:0 0 1em;max-width:62ch}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 22%,rgba(26,7,16,.1) 45%,rgba(26,7,16,.86) 82%,var(--night) 100%)}
 nav{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;padding-block:14px;width:100%;max-width:1180px;margin-inline:auto}
 nav a{text-decoration:none;padding:10px 0;min-height:44px}
-nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}nav a.mj{padding:4px 0}
 nav b{margin-inline-end:auto;font-size:17px}
 .lead{align-self:end;width:100%;max-width:1180px;margin-inline:auto;padding-block:22vh clamp(24px,4vw,48px);text-shadow:0 1px 14px rgba(26,7,16,.8)}
 h1{position:relative;width:1.194em;height:.74em;font-size:clamp(150px,min(29vw,41svh),360px);margin:0 0 .15em -.03em}
@@ -111,18 +111,18 @@ code{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 footer{padding:22px max(5vw,18px) 40px;font-size:14px;color:var(--dim)}
 footer p{margin:0 auto;max-width:1180px}
 .mj{display:flex;align-items:center;gap:10px}.mj img{height:36px;width:auto}
-footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-height:1.35}.big img{height:76px}.big .ch{margin-inline-start:auto;font-size:16px;padding:10px 0;min-height:44px;text-underline-offset:5px}.big .ch:hover{color:var(--lamp)}.big small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim)}
+footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-height:1.35}.big img{height:76px}.big .ch{margin-inline-start:auto;font-size:16px;padding:10px 0;min-height:44px;text-underline-offset:5px}.big .ch+.ch{margin-inline-start:8px}.big .ch:hover{color:var(--lamp)}.big small{display:block;font-size:12px;letter-spacing:.22em;color:var(--dim)}
 
 @media(max-width:900px){.five{grid-template-columns:repeat(6,minmax(0,1fr))}.five figure{grid-column:span 2}.five figure:nth-child(n+4){grid-column:span 3}.five figure:nth-child(n+4) img{aspect-ratio:4/3;object-position:50% 12%}}
 @media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.scenes figure,.scenes figure:nth-child(-n+2){grid-column:span 6}.btn{flex:1 1 100%}.lead{padding-top:38vh}}
-@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}.five figure,.five figure:nth-child(n+4){grid-column:auto;display:grid;grid-template-columns:38% 1fr;border-bottom:0;border-left:5px solid var(--c)}.five figure:nth-child(n) img{aspect-ratio:1;object-position:50% 12%}nav b{flex-basis:100%}nav{column-gap:15px}.hero h1 .han{left:1.0553em;top:.0198em;font-size:.62em}.hero::after{background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 20%,rgba(26,7,16,.12) 36%,rgba(26,7,16,.74) 52%,rgba(26,7,16,.88) 82%,var(--night) 100%)}}
+@media(max-width:560px){.five{grid-template-columns:minmax(0,1fr)}.five figure,.five figure:nth-child(n+4){grid-column:auto;display:grid;grid-template-columns:38% 1fr;border-bottom:0;border-left:5px solid var(--c)}.five figure:nth-child(n) img{aspect-ratio:1;object-position:50% 12%}nav b{flex-basis:100%}footer .big{flex-wrap:wrap}.big span{flex:1}.big .ch{margin-inline-start:0}.big::after{content:"";order:1;flex-basis:100%;height:0;margin-top:-16px}.big .ch{order:2}.big .ch+.ch{margin-inline-start:12px}nav{column-gap:15px}.hero h1 .han{left:1.0553em;top:.0198em;font-size:.62em}.hero::after{background:linear-gradient(180deg,rgba(26,7,16,.62) 0,rgba(26,7,16,0) 20%,rgba(26,7,16,.12) 36%,rgba(26,7,16,.74) 52%,rgba(26,7,16,.88) 82%,var(--night) 100%)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero">
 <img src="img/hero.jpg" alt="붉은 등이 늘어선 섬의 거리. 길 끝의 성 위에 검은 해가 떠 있다" fetchpriority="high">
-<nav><b class="mj"><img src="img/seal.webp" width="264" height="500" alt="武陣">무진 게임즈</b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a><a href="#stream">방송</a></nav>
+<nav><b><a class="mj" href="https://geukhan.github.io/"><img src="img/seal.webp" width="264" height="500" alt="武陣">무진 게임즈</a></b><a href="#film">영상</a><a href="#game">게임</a><a href="#install">설치</a><a href="#coop">함께 하기</a><a href="#help">안 될 때</a><a href="#stream">방송</a></nav>
 <div class="lead">
 <h1><img class="han" src="img/hanja.webp" width="1289" height="582" alt=""><img class="ti" src="img/title.webp" width="1071" height="572" alt="극한"></h1>
 <p>비가 그치지 않는 도시 무진에서 패를 모으고, 다섯 극한에 오른 자들과 싸우는 오픈 필드 3D 격투 액션.</p>
@@ -223,7 +223,7 @@ footer .big{gap:16px;margin-bottom:22px;color:var(--ink);font-size:21px;line-hei
 <p class="note">Developed by MUJIN GAMES (무진 게임즈)</p>
 </div></section>
 </main>
-<footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span><a class="ch" href="https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA" target="_blank" rel="noopener">유튜브 채널</a></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
+<footer><p class="mj big"><img src="img/seal.webp" width="264" height="500" alt="武陣"><span>무진 게임즈<small lang="en">MUJIN GAMES</small></span><a class="ch" href="https://geukhan.github.io/">무진 게임즈 사이트</a><a class="ch" href="https://www.youtube.com/channel/UCNBI1AQgjLyinYcY5bNsmfA" target="_blank" rel="noopener">유튜브 채널</a></p><p>Godot Engine으로 만들었습니다. 엔진의 이용 허락 글은 받은 파일 안에 들어 있습니다.</p></footer>
 <script>
 {
 const ua=navigator.userAgent, touch=/iPhone|iPad|Android/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
